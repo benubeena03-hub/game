@@ -1,0 +1,24 @@
+import random
+def number-guessing game():
+    secret = random.randint (1,100)
+    attempt=0
+    max_attempt=7
+    print("Number Guessing Game ")
+    print ("i picked a number between 1 & 100, you get 7 tries.\n")
+    while attempt < max_attempts;
+    try: 
+        guess=int (i+nput(f"Attempt{attmepts+1}/{max_attmepts} yours guess;"))
+        except Valueerrar:
+            print("Enter  Value Number!\n")
+            continue 
+            attempt+=1
+            if guess== secret
+            print (f"\n correct! you guessed it in {attempt}tries")
+            break 
+            elif guess<secret:
+                print ("Too low! Try higher.\n ")  
+                else:
+                    print (f"\n out of tries! The number user {secret}")
+                    if_name_=="_main_"
+                    number_guessing_game()
+                    
